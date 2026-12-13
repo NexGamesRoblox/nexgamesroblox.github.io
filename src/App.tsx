@@ -137,8 +137,9 @@ function useLivePlaying(): LivePlaying {
   useEffect(() => {
     const ours = new Set(data.games.map((g) => g.universeId));
     const ids = [...ours];
-    const urls: string[] = [];
-    for (let i = 0; i < ids.length; i += LIVE_BATCH) urls.push(`${LIVE_URL}?games=${encodeURIComponent(ids.slice(i, i + LIVE_BATCH).join(","))}`);
+    const batches: string[][] = [];
+    for (let i = 0; i < ids.length; i += LIVE_BATCH) batches.push(ids.slice(i, i + LIVE_BATCH));
+    let retries = 0; // extra calls left this round, so a round stays under the 12-a-minute limit
     let timer: ReturnType<typeof setTimeout> | undefined;
     let failures = 0;
     let stopped = false;
@@ -157,11 +158,22 @@ function useLivePlaying(): LivePlaying {
       return Object.keys(byId).length ? byId : null;
     };
 
-    const fetchBatch = async (url: string) => {
+    // RoTerminal rejects the whole batch (404) when it hasn't loaded one of the games yet, and names that
+    // game. Ask again without it so the other nine stay live; it is usually there by the next round.
+    const fetchBatch = async (batch: string[]): Promise<Record<string, number>> => {
+      const url = `${LIVE_URL}?games=${encodeURIComponent(batch.join(","))}`;
       const ctrl = new AbortController();
       const t = setTimeout(() => ctrl.abort(), 8000);
       try {
         const r = await fetch(url, { signal: ctrl.signal, credentials: "omit", referrerPolicy: "no-referrer", cache: "no-store" });
+        if (r.status === 404) {
+          const msg = String(((await r.json()) as { error?: { message?: unknown } })?.error?.message ?? "");
+          const missing = batch.find((id) => new RegExp(`\\b${id}\\b`).test(msg));
+          if (missing && batch.length > 1 && retries > 0) {
+            retries--;
+            return await fetchBatch(batch.filter((id) => id !== missing));
+          }
+        }
         if (!r.ok || !(r.headers.get("content-type") ?? "").includes("json")) throw new Error(String(r.status));
         const byId = parse(await r.json());
         if (!byId) throw new Error("bad data");
@@ -178,7 +190,8 @@ function useLivePlaying(): LivePlaying {
 
     const load = async () => {
       if (document.hidden) return; // resumes on visibilitychange
-      const results = await Promise.allSettled(urls.map(fetchBatch));
+      retries = Math.max(0, 11 - batches.length);
+      const results = await Promise.allSettled(batches.map(fetchBatch));
       const got = results.filter((r): r is PromiseFulfilledResult<Record<string, number>> => r.status === "fulfilled");
       if (got.length === 0) {
         failures++;

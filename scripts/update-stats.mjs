@@ -10,10 +10,18 @@ const dataFile = path.join(root, "src/games.json");
 const liveops = path.join(process.env.HOME, "Desktop/RobloxGames/LiveOps/data/games");
 
 const data = JSON.parse(fs.readFileSync(dataFile, "utf8"));
-const ids = data.games.map((g) => g.universeId).join(",");
-
-const info = await (await fetch(`https://games.roblox.com/v1/games?universeIds=${ids}`)).json();
-const thumbs = await (await fetch(`https://thumbnails.roblox.com/v1/games/multiget/thumbnails?universeIds=${ids}&countPerUniverse=1&size=768x432&format=Webp`)).json();
+// Roblox answers at most 50 universe ids per call, so ask in batches.
+const getJson = async (url) => {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`${r.status} from ${url.slice(0, 60)}, nothing saved, try again in a minute`);
+  return r.json();
+};
+const info = { data: [] }, thumbs = { data: [] };
+for (let i = 0; i < data.games.length; i += 50) {
+  const ids = data.games.slice(i, i + 50).map((g) => g.universeId).join(",");
+  info.data.push(...(await getJson(`https://games.roblox.com/v1/games?universeIds=${ids}`)).data);
+  thumbs.data.push(...(await getJson(`https://thumbnails.roblox.com/v1/games/multiget/thumbnails?universeIds=${ids}&countPerUniverse=1&size=768x432&format=Webp`)).data);
+}
 
 for (const g of data.games) {
   const live = info.data.find((x) => String(x.id) === g.universeId);
