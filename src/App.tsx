@@ -507,7 +507,7 @@ function Pill({ active, onClick, children }: { active: boolean; onClick: () => v
 // D · Stage: the big card is the focus (it keeps the accent border + glow); the strip below is a separate row
 // of every game, where every game is full brightness and the picked one just has a white outline, no blue.
 function GameStage({ list, cur, vis }: { list: Game[]; cur: (g: Game) => number; vis: (g: Game) => number }) {
-  const [id, setId] = useState(list[0]?.universeId);
+  const [id, setId] = useState<string>(); // unset until a visitor picks, so the big card follows the leader
   const picked = list.find((g) => g.universeId === id) ?? list[0];
   if (!picked) return null;
   return (
@@ -617,7 +617,7 @@ function PortfolioFolder({ list, cur, vis }: { list: Game[]; cur: (g: Game) => n
 
 function GamesSection({ playingById, visitsById }: { playingById: Record<string, number>; visitsById: Record<string, number> }) {
   const [filter, setFilter] = useState<"all" | "live" | "sold">("all");
-  const [sort, setSort] = useState<GameSort>("peak");
+  const [sort, setSort] = useState<GameSort>("now");
   const cur = (g: Game) => playingById[g.universeId] ?? g.playing;
   const vis = (g: Game) => visitsById[g.universeId] ?? g.visits;
   const main = data.games.filter((g) => !("folder" in g));
@@ -645,7 +645,8 @@ function GamesSection({ playingById, visitsById }: { playingById: Record<string,
           {GAME_SORTS.map((o) => <Pill key={o.key} active={sort === o.key} onClick={() => setSort(o.key)}>{o.label}</Pill>)}
         </div>
       </div>
-      <GameStage key={list.map((g) => g.universeId).join()} list={list} cur={cur} vis={vis} />
+      {/* keyed on the pills, not the order: live counts can reorder the strip without undoing a visitor's pick */}
+      <GameStage key={`${filter}-${sort}`} list={list} cur={cur} vis={vis} />
       <PortfolioFolder list={folder.sort((a, b) => cur(b) - cur(a))} cur={cur} vis={vis} />
     </>
   );
@@ -762,7 +763,7 @@ function App() {
                 <ModernButton href="#partner">Sell Your Game</ModernButton>
               </div>
               <LogoLoop
-                logos={data.games.filter((g) => !("folder" in g)).map((g) => {
+                logos={data.games.filter((g) => !("folder" in g)).sort((a, b) => b.playing - a.playing).map((g) => {
                   const current = live.byId[g.universeId] ?? g.playing;
                   const ccu = compact(Math.max(g.peakCcu, current));
                   const v = compact(live.visitsById[g.universeId] ?? g.visits);
