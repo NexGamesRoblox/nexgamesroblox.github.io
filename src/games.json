@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "games": [
     {
       "name": "+1 Bite Per Click",
       "universeId": "10534873486",
       "placeId": "124731807130219",
       "peakCcu": 21462,
-      "visits": 16800859,
+      "visits": 16805086,
       "thumb": "thumbs/bite.webp",
       "genre": "Simulation",
       "created": "2026-07-20",
-      "playing": 35
+      "playing": 50
     },
     {
       "name": "100 Players Lava Escape",
       "universeId": "8965717730",
       "placeId": "135535794227264",
       "peakCcu": 14800,
-      "visits": 30956898,
+      "visits": 31007033,
       "thumb": "thumbs/lava.webp",
       "genre": "Obby & Platformer",
       "created": "2025-10-17",
-      "playing": 235,
+      "playing": 303,
       "folder": "portfolio"
     },
     {
@@ -29,22 +29,22 @@
       "universeId": "10765356488",
       "placeId": "126928947958643",
       "peakCcu": 1455,
-      "visits": 1395281,
+      "visits": 1399979,
       "thumb": "thumbs/gaming.webp",
       "genre": "Simulation",
       "created": "2026-09-06",
-      "playing": 17
+      "playing": 30
     },
     {
       "name": "Car Track TYCOON!",
       "universeId": "10769026192",
       "placeId": "130467832570440",
       "peakCcu": 2983,
-      "visits": 2854308,
+      "visits": 2856574,
       "thumb": "thumbs/cartrack.webp",
       "genre": "Simulation",
       "created": "2026-10-02",
-      "playing": 13,
+      "playing": 9,
       "sold": "2026-10"
     },
     {
@@ -53,8 +53,8 @@
       "placeId": "113250049602058",
       "genre": "Simulation",
       "created": "2026-09-04",
-      "visits": 788665,
-      "playing": 10,
+      "visits": 789571,
+      "playing": 9,
       "peakCcu": 916,
       "thumb": "thumbs/god.webp"
     },
@@ -63,11 +63,11 @@
       "universeId": "10668037978",
       "placeId": "92613178318851",
       "peakCcu": 2869,
-      "visits": 833102,
+      "visits": 833644,
       "thumb": "thumbs/capybara.webp",
       "genre": "Simulation",
       "created": "2026-08-09",
-      "playing": 0
+      "playing": 7
     },
     {
       "name": "Unbox A Treadmill",
@@ -75,8 +75,8 @@
       "placeId": "120645013925187",
       "genre": "Simulation",
       "created": "2026-09-23",
-      "visits": 1341754,
-      "playing": 2,
+      "visits": 1342630,
+      "playing": 4,
       "peakCcu": 2178,
       "thumb": "thumbs/treadmill.webp"
     },
@@ -86,8 +86,8 @@
       "placeId": "133309434067088",
       "genre": "Obby & Platformer",
       "created": "2026-10-28",
-      "visits": 6029415,
-      "playing": 719,
+      "visits": 6129673,
+      "playing": 736,
       "peakCcu": 7500,
       "thumb": "thumbs/bike-downhill.webp"
     },
@@ -96,22 +96,33 @@
       "universeId": "10781876445",
       "placeId": "105089337782459",
       "peakCcu": 1218,
-      "visits": 100141,
+      "visits": 135336,
       "thumb": "thumbs/keyboard-car-ride.webp",
       "genre": "Simulation",
       "created": "2026-12-06",
-      "playing": 247
+      "playing": 316
+    },
+    {
+      "name": "Impossible Car Climb",
+      "universeId": "10777549229",
+      "placeId": "74456655556914",
+      "peakCcu": 356,
+      "visits": 477903,
+      "thumb": "thumbs/impossible-car-climb.webp",
+      "genre": "Simulation",
+      "created": "2026-11-18",
+      "playing": 119
     },
     {
       "name": "Weapon Craft",
       "universeId": "10781535573",
       "placeId": "102368661723518",
       "peakCcu": 1675,
-      "visits": 114933,
+      "visits": 296124,
       "thumb": "thumbs/weapon-craft.webp",
       "genre": "Action",
       "created": "2026-12-05",
-      "playing": 1622
+      "playing": 515
     },
     {
       "name": "Math Glass Bridge 🧠",
@@ -119,8 +130,8 @@
       "placeId": "106251887264209",
       "genre": "Obby & Platformer",
       "created": "2026-02-21",
-      "visits": 30105940,
-      "playing": 463,
+      "visits": 30181525,
+      "playing": 429,
       "peakCcu": 19583,
       "thumb": "thumbs/math.webp",
       "folder": "portfolio"
@@ -131,8 +142,8 @@
       "placeId": "126842024171382",
       "genre": "Obby & Platformer",
       "created": "2026-03-02",
-      "visits": 8281741,
-      "playing": 205,
+      "visits": 8343465,
+      "playing": 346,
       "peakCcu": 6018,
       "thumb": "thumbs/brainrot-memory.webp",
       "folder": "portfolio"
@@ -143,8 +154,8 @@
       "placeId": "117358254531194",
       "genre": "Obby & Platformer",
       "created": "2026-01-30",
-      "visits": 20617960,
-      "playing": 689,
+      "visits": 20752758,
+      "playing": 809,
       "peakCcu": 4500,
       "thumb": "thumbs/impossible-memory.webp",
       "folder": "portfolio"
@@ -155,8 +166,8 @@
       "placeId": "136528538641545",
       "genre": "Obby & Platformer",
       "created": "2026-01-30",
-      "visits": 14766956,
-      "playing": 27,
+      "visits": 14776409,
+      "playing": 44,
       "peakCcu": 2500,
       "thumb": "thumbs/logo.webp",
       "folder": "portfolio"
@@ -167,8 +178,8 @@
       "placeId": "115639168226415",
       "genre": "Party & Casual",
       "created": "2026-02-05",
-      "visits": 17475825,
-      "playing": 366,
+      "visits": 17531829,
+      "playing": 260,
       "peakCcu": 8900,
       "thumb": "thumbs/kpop-color.webp",
       "folder": "portfolio"
@@ -179,8 +190,8 @@
       "placeId": "104151188892520",
       "genre": "Obby & Platformer",
       "created": "2026-02-05",
-      "visits": 10626102,
-      "playing": 80,
+      "visits": 10641366,
+      "playing": 57,
       "peakCcu": 2011,
       "thumb": "thumbs/spelling.webp",
       "folder": "portfolio"
@@ -191,8 +202,8 @@
       "placeId": "87575075551486",
       "genre": "Obby & Platformer",
       "created": "2025-12-30",
-      "visits": 13944416,
-      "playing": 155,
+      "visits": 13980925,
+      "playing": 178,
       "peakCcu": 1703,
       "thumb": "thumbs/kpop-glass-2.webp",
       "folder": "portfolio"
@@ -203,8 +214,8 @@
       "placeId": "88080689424450",
       "genre": "Obby & Platformer",
       "created": "2026-02-05",
-      "visits": 42976057,
-      "playing": 271,
+      "visits": 43032726,
+      "playing": 254,
       "peakCcu": 540,
       "thumb": "thumbs/country-glass.webp",
       "folder": "portfolio"
@@ -227,8 +238,8 @@
       "placeId": "128828223305987",
       "genre": "Obby & Platformer",
       "created": "2025-08-04",
-      "visits": 74048373,
-      "playing": 29,
+      "visits": 74055656,
+      "playing": 20,
       "peakCcu": 544,
       "thumb": "thumbs/kpop-glass.webp",
       "folder": "portfolio"
@@ -263,8 +274,8 @@
       "placeId": "79045792373241",
       "genre": "Obby & Platformer",
       "created": "2025-10-23",
-      "visits": 8881560,
-      "playing": 84,
+      "visits": 8902962,
+      "playing": 86,
       "peakCcu": 254,
       "thumb": "thumbs/nao-chorax.webp",
       "folder": "portfolio"
@@ -275,8 +286,8 @@
       "placeId": "118891884735667",
       "genre": "Obby & Platformer",
       "created": "2025-06-26",
-      "visits": 102782774,
-      "playing": 273,
+      "visits": 102834915,
+      "playing": 320,
       "peakCcu": 1720,
       "thumb": "thumbs/teamwork-tower.webp",
       "folder": "portfolio"
@@ -287,8 +298,8 @@
       "placeId": "91193393488569",
       "genre": "Obby & Platformer",
       "created": "2025-07-15",
-      "visits": 80182821,
-      "playing": 846,
+      "visits": 80305110,
+      "playing": 717,
       "peakCcu": 1300,
       "thumb": "thumbs/teamwork-tower-2.webp",
       "folder": "portfolio"
@@ -299,8 +310,8 @@
       "placeId": "90053646552411",
       "genre": "Obby & Platformer",
       "created": "2026-03-18",
-      "visits": 81036037,
-      "playing": 174,
+      "visits": 81063245,
+      "playing": 139,
       "peakCcu": 3999,
       "thumb": "thumbs/climb-kpop-tower.webp",
       "folder": "portfolio"
@@ -311,8 +322,8 @@
       "placeId": "101701095979275",
       "genre": "Obby & Platformer",
       "created": "2026-05-04",
-      "visits": 4144263,
-      "playing": 272,
+      "visits": 4188138,
+      "playing": 166,
       "peakCcu": 328,
       "thumb": "thumbs/kpop-teamwork-tower.webp",
       "folder": "portfolio"
@@ -323,8 +334,8 @@
       "placeId": "122892536380985",
       "genre": "Obby & Platformer",
       "created": "2025-07-23",
-      "visits": 23335087,
-      "playing": 285,
+      "visits": 23375430,
+      "playing": 88,
       "peakCcu": 285,
       "thumb": "thumbs/no-jumping-tower.webp",
       "folder": "portfolio"
@@ -335,8 +346,8 @@
       "placeId": "95264113938067",
       "genre": "Obby & Platformer",
       "created": "2025-08-09",
-      "visits": 8235939,
-      "playing": 21,
+      "visits": 8239003,
+      "playing": 17,
       "peakCcu": 105,
       "thumb": "thumbs/teamwork-troll-tower.webp",
       "folder": "portfolio"
@@ -394,11 +405,11 @@
       "universeId": "9011050648",
       "placeId": "98520674214279",
       "peakCcu": 612,
-      "visits": 16808467,
+      "visits": 16828728,
       "thumb": "thumbs/kpop-jump-rope.webp",
       "genre": "Obby & Platformer",
       "created": "2025-10-23",
-      "playing": 64,
+      "playing": 139,
       "folder": "portfolio"
     },
     {
@@ -406,11 +417,11 @@
       "universeId": "10120106682",
       "placeId": "90839208774315",
       "peakCcu": 496,
-      "visits": 10822038,
+      "visits": 10854039,
       "thumb": "thumbs/meet-caylus.webp",
       "genre": "Obby & Platformer",
       "created": "2026-05-03",
-      "playing": 314,
+      "playing": 258,
       "folder": "portfolio"
     },
     {
@@ -430,11 +441,11 @@
       "universeId": "9488991674",
       "placeId": "127849731915912",
       "peakCcu": 525,
-      "visits": 6940320,
+      "visits": 6970821,
       "thumb": "thumbs/climb-zootopia-2.webp",
       "genre": "Obby & Platformer",
       "created": "2026-01-02",
-      "playing": 210,
+      "playing": 146,
       "folder": "portfolio"
     },
     {
@@ -454,11 +465,11 @@
       "universeId": "10345973434",
       "placeId": "110258689303216",
       "peakCcu": 367,
-      "visits": 7957144,
+      "visits": 7989233,
       "thumb": "thumbs/100-players-glass-bridge.webp",
       "genre": "Obby & Platformer",
       "created": "2026-06-17",
-      "playing": 144,
+      "playing": 180,
       "folder": "portfolio"
     },
     {
@@ -466,11 +477,11 @@
       "universeId": "10770735245",
       "placeId": "103446156551353",
       "peakCcu": 1869,
-      "visits": 1217798,
+      "visits": 1224434,
       "thumb": "thumbs/escape-lava.webp",
       "genre": "Obby & Platformer",
       "created": "2026-10-13",
-      "playing": 44,
+      "playing": 40,
       "folder": "portfolio"
     },
     {
@@ -502,7 +513,7 @@
       "universeId": "9639771576",
       "placeId": "118944733529337",
       "peakCcu": 1224,
-      "visits": 1243588,
+      "visits": 1243596,
       "thumb": "thumbs/climb-stranger-things.webp",
       "genre": "Obby & Platformer",
       "created": "2026-01-29",
@@ -538,7 +549,7 @@
       "universeId": "9082908985",
       "placeId": "111422072686473",
       "peakCcu": 730,
-      "visits": 2680574,
+      "visits": 2680597,
       "thumb": "thumbs/climb-nao-chorax.webp",
       "genre": "Simulation",
       "created": "2025-11-01",
@@ -550,7 +561,7 @@
       "universeId": "9115844138",
       "placeId": "125573658358370",
       "peakCcu": 530,
-      "visits": 1065604,
+      "visits": 1065606,
       "thumb": "thumbs/climb-shrek.webp",
       "genre": "Obby & Platformer",
       "created": "2025-11-06",
@@ -598,11 +609,11 @@
       "universeId": "9059958413",
       "placeId": "84063552465731",
       "peakCcu": 323,
-      "visits": 9231369,
+      "visits": 9280430,
       "thumb": "thumbs/kpop-rlgl.webp",
       "genre": "Obby & Platformer",
       "created": "2025-10-29",
-      "playing": 153,
+      "playing": 241,
       "folder": "portfolio"
     },
     {
@@ -610,11 +621,11 @@
       "universeId": "10780452860",
       "placeId": "79876258873806",
       "peakCcu": 2234,
-      "visits": 460393,
+      "visits": 466809,
       "thumb": "thumbs/christmas-glass-bridge.webp",
       "genre": "Obby & Platformer",
       "created": "2026-12-02",
-      "playing": 43,
+      "playing": 24,
       "folder": "portfolio"
     },
     {
@@ -622,11 +633,11 @@
       "universeId": "10780332287",
       "placeId": "80998734619451",
       "peakCcu": 749,
-      "visits": 223047,
+      "visits": 226399,
       "thumb": "thumbs/animal-glass-bridge.webp",
       "genre": "Obby & Platformer",
       "created": "2026-12-02",
-      "playing": 18,
+      "playing": 6,
       "folder": "portfolio"
     },
     {
@@ -634,11 +645,11 @@
       "universeId": "10780440710",
       "placeId": "95746624541295",
       "peakCcu": 687,
-      "visits": 179161,
+      "visits": 181210,
       "thumb": "thumbs/monkey-glass-bridge.webp",
       "genre": "Obby & Platformer",
       "created": "2026-12-02",
-      "playing": 10,
+      "playing": 11,
       "folder": "portfolio"
     },
     {
@@ -646,11 +657,11 @@
       "universeId": "10779890286",
       "placeId": "128428421445022",
       "peakCcu": 2763,
-      "visits": 622838,
+      "visits": 756788,
       "thumb": "thumbs/impossible-country.webp",
       "genre": "Obby & Platformer",
       "created": "2026-11-29",
-      "playing": 595,
+      "playing": 955,
       "folder": "portfolio"
     },
     {
@@ -658,11 +669,11 @@
       "universeId": "10780463869",
       "placeId": "125628999525655",
       "peakCcu": 1011,
-      "visits": 270774,
+      "visits": 280889,
       "thumb": "thumbs/meet-santa.webp",
       "genre": "Obby & Platformer",
       "created": "2026-12-02",
-      "playing": 60,
+      "playing": 48,
       "folder": "portfolio"
     },
     {
@@ -670,11 +681,11 @@
       "universeId": "10780447123",
       "placeId": "122466652200710",
       "peakCcu": 456,
-      "visits": 163991,
+      "visits": 165084,
       "thumb": "thumbs/spidey-glass-bridge.webp",
       "genre": "Obby & Platformer",
       "created": "2026-12-02",
-      "playing": 4,
+      "playing": 1,
       "folder": "portfolio"
     },
     {
@@ -682,11 +693,11 @@
       "universeId": "10780462742",
       "placeId": "73179568795926",
       "peakCcu": 795,
-      "visits": 190091,
+      "visits": 192246,
       "thumb": "thumbs/meet-avengers.webp",
       "genre": "Obby & Platformer",
       "created": "2026-12-02",
-      "playing": 10,
+      "playing": 15,
       "folder": "portfolio"
     }
   ]
